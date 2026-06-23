@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Portfólio</title>
+</head>
+
+<body>
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio">Inicio</a>
+            </li>
+            <li>
+                <a href="#sobre">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos">Projetos</a>
+            </li>
+            <li>
+                <a href="#habilidades">Habilidades</a>
+            </li>
+            <li>
+                <a href="#contatos">Contatos</a>
+            </li>
+        </ul>
+    </nav>
+    <main id="inicio" class="cabecalho">
+        <div>
+            <img src="./foto_julia.png" alt="Foto de Julia" class="foto-perfil">
+            <h1>Julia Oliveira</h1>
+            <p>Desenvolverdora Front End</p>
+        </div>
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Me chamo Júlia, tenho 18 anos e estou iniciando minha trajetória na área de Tecnologia da Informação.
+                Atualmente, venho estudando e adquirindo experiência nesse campo, que sempre despertou muito meu
+                interesse.
+                Desde pequena, tive contato com computadores e sempre fui curiosa para entender como a tecnologia
+                funciona, como os sistemas são estruturados e de que forma as redes operam. Esse fascínio me fez
+                perceber, ao longo do tempo, o quanto a tecnologia está diretamente ligada ao futuro e à transformação
+                da sociedade.
+                Aos 17 anos, decidi ingressar no curso de Análise e Desenvolvimento de Sistemas, por ser uma área que me
+                permitiria entrar mais rapidamente no mercado de trabalho e, ao mesmo tempo, me proporcionar diversas
+                oportunidades de aprendizado e crescimento profissional.
+            </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetpos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+<a href="https://juliaoliveira-osilva.github.io/curriculo.webb/" target="_blank" class="link-card">
+    <div class="projetos-card">
+        <img src="./projeto1.png" alt="Projeto 1" class="projetos-imagem">
+        <h3 class="info-projetos">Currículo Web</h3>
+        <p class="paragrafo-projetos">Meu primeiro projeto</p>
+    </div>
+</a>
+            <div class="projetos-card">
+                <img src="./projeto2.png" alt="Projeto 2" class="projetos-imagem">
+                <h3 class="info-projetos">Portfólio</h3>
+                <p class="paragrafo-projetos">Meu segundo projeto</p>
+            </div>
+            <div class="projetos-card">
+                <img src="./projeto3.png" alt="Projeto 3" class="projetos-imagem">
+                <h3 class="info-projetos">Timer</h3>
+                <p class="paragrafo-projetos">Meu terceiro projeto</p>
+            </div>
+        </div>
+
+    </section>
+    <section id="habilidades" class="habilidades">
+        <p class="habilidades-titulo">Minhas habilidades</p>
+        <div class="habilidades-caixa">
+            <p class="habilidades-paragrafo">Atualmente, estou avançando nos estudos de HTML, CSS e JavaScript. Tenho
+                praticado uma rotina em que utilizo essas três tecnologias em conjunto, com o objetivo de aperfeiçoar
+                minha forma de aplicar e adaptar os códigos em diferentes projetos.
+                Em HTML, possuo noções de estruturação de páginas e desenvolvimento de interfaces responsivas, além de
+                estar me familiarizando com ferramentas e frameworks como Angular e Vue.
+                Em CSS, busco sempre desenvolver layouts responsivos e com um bom acabamento visual, pensando na
+                experiência do usuário que irá acessar meus projetos. Por isso, meu foco é entregar trabalhos bem
+                estruturados e visualmente agradáveis.
+                Em JavaScript, continuo em constante evolução, já que se trata de uma linguagem fundamental para a
+                programação web e um grande diferencial quando aplicada corretamente em sites e aplicações.
+                Pretendo continuar evoluindo na área e expandir meus conhecimentos para outras linguagens e tecnologias,
+                sempre com o objetivo de crescer profissionalmente.
+            </p>
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Contatos</h2>
+        <form class="formulario-contato" id="formulario">
+            <div class="name-form">
+                <input placeholder="Nome" class="campo-form">
+            </div>
+            <div class="grupo-form">
+                <textarea class="text-form" placeholder="Digite sua mensagem" name="caixa-de-texto" id="contatos"></textarea>
+            </div>
+            <div>
+                <button type="submit" class="botao">Enviar Mensagem</button>
+            </div>
+
+        </form>
+    </section>
+</body>
+
+</html>
